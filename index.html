@@ -1,0 +1,1577 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ÓPPUS | Propriedade Intelectual & Direito Empresarial</title>
+  <meta name="description" content="Assessoria jurídica estratégica para empresas que buscam solidez e exclusividade. Registro de marcas no INPI, consultoria em propriedade intelectual e direito contratual." />
+  <meta name="keywords" content="ÓPPUS, Propriedade Intelectual, Registro de Marca, INPI, Direito Empresarial, Contratos, Samuel Steferson, OAB MG" />
+  <link rel="icon" type="image/png" href="Simbolo-Colorido.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ===================================================
+       ÓPPUS LANDING PAGE — PREMIUM / HIGH-TICKET
+       Manual de Marca: Dourado #f7b15f | Escuro #1e1e1e
+       Creme #fcedd9 | Vinho #7c2a2c
+    =================================================== */
+
+    *, *::before, *::after {
+      margin: 0; padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --dark:       #1e1e1e;
+      --dark-2:     #141414;
+      --light:      #fcedd9;
+      --gold:       #f7b15f;
+      --gold-light: #f9c47e;
+      --gold-dark:  #c8883a;
+      --red:        #7c2a2c;
+      --red-hover:  #9a3436;
+      --white:      #ffffff;
+      --cream-text: rgba(252,237,217,0.90);
+      --dark-text:  rgba(30,30,30,0.85);
+      --f-head:     'Playfair Display', Georgia, serif;
+      --f-body:     'Montserrat', sans-serif;
+      --glow-gold:  0 0 40px rgba(247,177,95,0.40), 0 0 80px rgba(247,177,95,0.15);
+      --glow-red:   0 0 30px rgba(124,42,44,0.60), 0 0 60px rgba(124,42,44,0.25);
+      --ease:       cubic-bezier(0.16,1,0.3,1);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--f-body);
+      background: var(--dark);
+      color: var(--cream-text);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ---- UNIVERSAL CENTERING ---- */
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 28px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    section {
+      width: 100%;
+      padding: 110px 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* =========================================================
+       TYPOGRAPHY SYSTEM
+    ========================================================= */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--f-body);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--gold);
+      padding: 8px 22px;
+      border: 1px solid rgba(247,177,95,0.35);
+      border-radius: 100px;
+      background: rgba(247,177,95,0.07);
+      backdrop-filter: blur(10px);
+      margin-bottom: 28px;
+    }
+    .eyebrow::before, .eyebrow::after {
+      content: '';
+      display: block;
+      width: 24px;
+      height: 1px;
+      background: var(--gold);
+      opacity: 0.6;
+    }
+
+    .fold-light .eyebrow {
+      color: var(--red);
+      border-color: rgba(124,42,44,0.30);
+      background: rgba(124,42,44,0.06);
+    }
+    .fold-light .eyebrow::before,
+    .fold-light .eyebrow::after {
+      background: var(--red);
+    }
+
+    h1, h2 {
+      font-family: var(--f-head);
+      text-align: center;
+    }
+
+    h1 {
+      font-size: clamp(2.2rem, 4.5vw, 3.8rem);
+      font-weight: 700;
+      line-height: 1.18;
+      color: var(--white);
+      margin-bottom: 28px;
+      max-width: 900px;
+    }
+    h1 em {
+      font-style: italic;
+      color: var(--gold);
+    }
+
+    h2 {
+      font-size: clamp(1.9rem, 3.5vw, 3rem);
+      font-weight: 700;
+      line-height: 1.25;
+      margin-bottom: 24px;
+      max-width: 820px;
+    }
+    .fold-dark  h2 { color: var(--white); }
+    .fold-light h2 { color: var(--dark); }
+
+    h3 {
+      font-family: var(--f-head);
+      font-size: 1.25rem;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    p.lead {
+      font-size: 1.12rem;
+      font-weight: 400;
+      line-height: 1.80;
+      max-width: 780px;
+      text-align: center;
+    }
+    .fold-dark  p.lead { color: var(--cream-text); }
+    .fold-light p.lead { color: var(--dark-text); }
+
+    /* =========================================================
+       DARK / LIGHT FOLD SYSTEM
+    ========================================================= */
+    .fold-dark {
+      background: var(--dark);
+      background-image:
+        radial-gradient(ellipse 70% 50% at 50% -10%, rgba(247,177,95,0.10) 0%, transparent 70%),
+        radial-gradient(ellipse 60% 40% at 50% 110%, rgba(124,42,44,0.14) 0%, transparent 70%);
+    }
+    .fold-light {
+      background: var(--light);
+      background-image:
+        radial-gradient(ellipse 70% 50% at 50% -10%, rgba(247,177,95,0.18) 0%, transparent 70%),
+        radial-gradient(ellipse 60% 40% at 50% 110%, rgba(30,30,30,0.04) 0%, transparent 70%);
+    }
+
+    /* =========================================================
+       DIVIDER LINE
+    ========================================================= */
+    .gold-divider {
+      width: 80px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 0 auto 48px auto;
+      border: none;
+    }
+
+    /* =========================================================
+       BUTTON CTA
+    ========================================================= */
+    .btn-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 20px 52px;
+      background: linear-gradient(135deg, var(--red) 0%, #9a3436 100%);
+      color: #fff !important;
+      font-family: var(--f-body);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 100px;
+      border: 1px solid rgba(247,177,95,0.45);
+      box-shadow: var(--glow-red), inset 0 1px 0 rgba(255,255,255,0.1);
+      transition: all 0.35s var(--ease);
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      margin-top: 18px;
+    }
+    .btn-cta::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(247,177,95,0.35) 0%, transparent 60%);
+      opacity: 0;
+      transition: opacity 0.35s var(--ease);
+    }
+    .btn-cta:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 0 50px rgba(124,42,44,0.85), 0 0 90px rgba(247,177,95,0.4), inset 0 1px 0 rgba(255,255,255,0.15);
+      border-color: var(--gold);
+    }
+    .btn-cta:hover::before { opacity: 1; }
+    .btn-cta svg {
+      width: 18px; height: 18px;
+      transition: transform 0.3s var(--ease);
+    }
+    .btn-cta:hover svg { transform: translateX(4px); }
+
+    /* =========================================================
+       FLOATING WHATSAPP
+    ========================================================= */
+    .wa-float {
+      position: fixed;
+      bottom: 32px; right: 32px;
+      width: 68px; height: 68px;
+      background: #25d366;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 8px 30px rgba(37,211,102,0.5);
+      z-index: 9999;
+      text-decoration: none;
+      transition: transform 0.3s var(--ease);
+      animation: waPulse 2.5s ease-in-out infinite;
+    }
+    .wa-float:hover { transform: scale(1.12); }
+    .wa-float svg { width: 38px; height: 38px; fill: #fff; }
+
+    @keyframes waPulse {
+      0%   { box-shadow: 0 0 0 0 rgba(37,211,102,0.55), 0 8px 30px rgba(37,211,102,0.4); }
+      60%  { box-shadow: 0 0 0 22px rgba(37,211,102,0),  0 8px 30px rgba(37,211,102,0.4); }
+      100% { box-shadow: 0 0 0 0 rgba(37,211,102,0),     0 8px 30px rgba(37,211,102,0.4); }
+    }
+
+    /* =========================================================
+       SECTION 1: HERO
+    ========================================================= */
+    #hero {
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      padding: 60px 0 90px;
+      position: relative;
+    }
+
+    /* Animated grid mesh background */
+    #hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(247,177,95,0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(247,177,95,0.045) 1px, transparent 1px);
+      background-size: 60px 60px;
+      mask-image: radial-gradient(ellipse 90% 90% at 50% 50%, black 30%, transparent 80%);
+      pointer-events: none;
+    }
+
+    /* Gold ambient glow orbs */
+    .hero-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .hero-orb-1 {
+      width: 500px; height: 500px;
+      background: radial-gradient(circle, rgba(247,177,95,0.14) 0%, transparent 70%);
+      top: -100px; left: 50%;
+      transform: translateX(-50%);
+    }
+    .hero-orb-2 {
+      width: 300px; height: 300px;
+      background: radial-gradient(circle, rgba(124,42,44,0.18) 0%, transparent 70%);
+      bottom: 0; right: -60px;
+    }
+    .hero-orb-3 {
+      width: 250px; height: 250px;
+      background: radial-gradient(circle, rgba(124,42,44,0.12) 0%, transparent 70%);
+      bottom: 50px; left: -40px;
+    }
+
+    #hero .container { position: relative; z-index: 2; }
+
+    .hero-logo {
+      width: min(420px, 80vw);
+      height: auto;
+      margin-bottom: 52px;
+      /* Hero logo has white background - we invert to dark using filter */
+      filter: brightness(0) invert(1) sepia(1) saturate(2) hue-rotate(5deg);
+      animation: logoFadeIn 1.2s var(--ease) both;
+    }
+    @media (max-width: 768px) {
+      .hero-logo { width: min(300px, 58vw); margin-bottom: 36px; }
+    }
+    @media (max-width: 480px) {
+      .hero-logo { width: min(220px, 52vw); margin-bottom: 28px; }
+    }
+
+    @keyframes logoFadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-tag {
+      animation: fadeUp 0.9s 0.2s var(--ease) both;
+    }
+    h1 { animation: fadeUp 0.9s 0.4s var(--ease) both; }
+    .hero-sub { animation: fadeUp 0.9s 0.6s var(--ease) both; }
+    .hero-cta { animation: fadeUp 0.9s 0.8s var(--ease) both; }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Divider line animated */
+    .hero-line {
+      width: 1px;
+      height: 80px;
+      background: linear-gradient(to bottom, transparent, var(--gold), transparent);
+      margin: 60px auto 0;
+      animation: lineGrow 1.4s 1s var(--ease) both;
+    }
+    @keyframes lineGrow {
+      from { height: 0; opacity: 0; }
+      to   { height: 80px; opacity: 1; }
+    }
+
+    /* =========================================================
+       SECTION 2: SOLUÇÕES JURÍDICAS
+    ========================================================= */
+    .solutions-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      width: 100%;
+      margin: 52px 0;
+    }
+    @media (max-width: 900px) { .solutions-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .solutions-grid { grid-template-columns: 1fr; } }
+
+    /* Glassmorphism card on light */
+    .sol-card {
+      background: rgba(255,255,255,0.42);
+      backdrop-filter: blur(18px) saturate(180%);
+      -webkit-backdrop-filter: blur(18px) saturate(180%);
+      border: 1px solid rgba(247,177,95,0.50);
+      border-radius: 20px;
+      padding: 40px 28px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      transition: all 0.38s var(--ease);
+      position: relative;
+      overflow: hidden;
+    }
+    .sol-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      opacity: 0;
+      transition: opacity 0.35s var(--ease);
+    }
+    .sol-card:hover {
+      transform: translateY(-10px);
+      background: rgba(255,255,255,0.65);
+      border-color: var(--gold-dark);
+      box-shadow: 0 24px 60px rgba(124,42,44,0.12), 0 0 0 1px rgba(247,177,95,0.2);
+    }
+    .sol-card:hover::before { opacity: 1; }
+
+    .sol-icon {
+      width: 72px; height: 72px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, rgba(247,177,95,0.18) 0%, rgba(124,42,44,0.12) 100%);
+      border: 1.5px solid rgba(247,177,95,0.55);
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 22px;
+      color: var(--red);
+      transition: all 0.38s var(--ease);
+      position: relative;
+    }
+    .sol-icon svg { width: 28px; height: 28px; stroke: currentColor; fill: none; stroke-width: 1.8; }
+    .sol-card:hover .sol-icon {
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+      border-color: var(--gold);
+      color: var(--dark);
+      box-shadow: 0 0 24px rgba(247,177,95,0.5);
+    }
+
+    .sol-card h3 {
+      font-size: 1.15rem;
+      color: var(--dark);
+      margin-bottom: 14px;
+      line-height: 1.35;
+    }
+    .sol-card p {
+      font-size: 0.92rem;
+      color: var(--dark-text);
+      line-height: 1.70;
+    }
+
+    /* =========================================================
+       SECTION 3: SOBRE A ÓPPUS
+    ========================================================= */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+      width: 100%;
+      margin: 60px 0;
+    }
+    @media (max-width: 820px) {
+      .about-grid { grid-template-columns: 1fr; gap: 50px; }
+    }
+
+    /* Elegant lawyer photo frame */
+    .lawyer-frame-outer {
+      position: relative;
+      width: min(360px, 85vw);
+      margin: 0 auto;
+    }
+
+    /* Decorative corner ornaments */
+    .lawyer-frame-outer::before,
+    .lawyer-frame-outer::after {
+      content: '';
+      position: absolute;
+      width: 60px; height: 60px;
+      border-color: var(--gold);
+      border-style: solid;
+      z-index: 4;
+    }
+    .lawyer-frame-outer::before {
+      top: -8px; left: -8px;
+      border-width: 2px 0 0 2px;
+    }
+    .lawyer-frame-outer::after {
+      bottom: 40px; right: -8px;
+      border-width: 0 2px 2px 0;
+    }
+
+    .lawyer-frame-inner {
+      position: relative;
+      border-radius: 4px;
+      overflow: hidden;
+      /* Golden border glow */
+      box-shadow:
+        0 0 0 1px rgba(247,177,95,0.6),
+        0 0 0 6px rgba(30,30,30,0.95),
+        0 0 0 7px rgba(247,177,95,0.35),
+        0 30px 80px rgba(0,0,0,0.70),
+        var(--glow-gold);
+    }
+
+    .lawyer-img {
+      width: 100%;
+      display: block;
+      object-fit: cover;
+      filter: contrast(1.04) brightness(1.0);
+      transition: transform 0.8s var(--ease);
+    }
+    .lawyer-frame-outer:hover .lawyer-img { transform: scale(1.03); }
+
+    /* Gold shimmer overlay on hover */
+    .lawyer-frame-inner::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(247,177,95,0.12) 0%, transparent 50%, rgba(124,42,44,0.08) 100%);
+      pointer-events: none;
+    }
+
+    /* Bottom badge on photo */
+    .lawyer-badge {
+      position: absolute;
+      bottom: -16px; left: 50%;
+      transform: translateX(-50%);
+      background: linear-gradient(135deg, var(--dark-2) 0%, var(--dark) 100%);
+      border: 1px solid rgba(247,177,95,0.55);
+      border-radius: 100px;
+      padding: 12px 28px;
+      white-space: nowrap;
+      box-shadow: var(--glow-gold), 0 10px 30px rgba(0,0,0,0.4);
+      backdrop-filter: blur(8px);
+      z-index: 5;
+    }
+    .lawyer-badge span {
+      font-family: var(--f-head);
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 1px;
+      display: block;
+      text-align: center;
+    }
+    .lawyer-badge small {
+      font-family: var(--f-body);
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: rgba(252,237,217,0.65);
+      display: block;
+      text-align: center;
+      margin-top: 2px;
+    }
+
+    /* About right column */
+    .about-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    /* Differentials */
+    .differentials {
+      list-style: none;
+      margin: 36px 0;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .diff-item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--cream-text);
+      text-align: center;
+    }
+    .diff-check {
+      width: 28px; height: 28px;
+      border-radius: 50%;
+      background: rgba(247,177,95,0.12);
+      border: 1px solid rgba(247,177,95,0.5);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+      color: var(--gold);
+    }
+    .diff-check svg { width: 14px; height: 14px; fill: currentColor; }
+
+    /* =========================================================
+       SECTION 4: POR QUE ESCOLHER A ÓPPUS?
+    ========================================================= */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      width: 100%;
+      margin: 52px 0;
+    }
+    @media (max-width: 900px) { .why-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .why-grid { grid-template-columns: 1fr; } }
+
+    .why-card {
+      background: rgba(255,255,255,0.48);
+      backdrop-filter: blur(20px) saturate(170%);
+      -webkit-backdrop-filter: blur(20px) saturate(170%);
+      border: 1px solid rgba(124,42,44,0.22);
+      border-radius: 18px;
+      padding: 36px 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      transition: all 0.38s var(--ease);
+      position: relative;
+      overflow: hidden;
+    }
+    .why-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--red), transparent);
+      opacity: 0;
+      transition: opacity 0.35s var(--ease);
+    }
+    .why-card:hover {
+      transform: translateY(-8px);
+      background: rgba(255,255,255,0.72);
+      border-color: var(--red);
+      box-shadow: 0 20px 50px rgba(124,42,44,0.15);
+    }
+    .why-card:hover::after { opacity: 1; }
+
+    .why-number {
+      font-family: var(--f-head);
+      font-size: 2.8rem;
+      font-weight: 800;
+      color: rgba(124,42,44,0.12);
+      line-height: 1;
+      margin-bottom: 12px;
+      text-align: center;
+    }
+    .why-card h3 {
+      font-size: 0.85rem;
+      font-family: var(--f-body);
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--red);
+      margin-bottom: 12px;
+    }
+    .why-card p {
+      font-size: 0.93rem;
+      color: var(--dark-text);
+      line-height: 1.65;
+    }
+
+    /* Last card: span full on 3-col */
+    .why-grid .why-card:last-child {
+      grid-column: span 1;
+    }
+    @media (min-width: 901px) {
+      /* 5 cards in 3 col: row 1 = 3, row 2 = 2 centered */
+      .why-grid {
+        grid-template-columns: repeat(6, 1fr);
+      }
+      .why-grid .why-card { grid-column: span 2; }
+      .why-grid .why-card:nth-child(4) { grid-column: 2 / span 2; }
+      .why-grid .why-card:nth-child(5) { grid-column: 4 / span 2; }
+    }
+    @media (max-width: 900px) {
+      .why-grid { grid-template-columns: 1fr 1fr; }
+      .why-grid .why-card { grid-column: span 1; }
+      .why-grid .why-card:last-child { grid-column: span 2; }
+    }
+    @media (max-width: 560px) {
+      .why-grid { grid-template-columns: 1fr; }
+      .why-grid .why-card,
+      .why-grid .why-card:last-child { grid-column: span 1; }
+    }
+
+    /* =========================================================
+       SECTION 5: COMPROMISSO E EXCELÊNCIA
+    ========================================================= */
+    .badges-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      justify-content: center;
+      align-items: center;
+      margin: 48px 0;
+    }
+
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 30px;
+      background: linear-gradient(135deg, rgba(247,177,95,0.1) 0%, rgba(124,42,44,0.15) 100%);
+      border: 1px solid rgba(247,177,95,0.50);
+      border-radius: 100px;
+      font-family: var(--f-body);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--gold);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+      transition: all 0.35s var(--ease);
+      cursor: default;
+    }
+    .badge-pill:hover {
+      background: var(--gold);
+      color: var(--dark);
+      border-color: var(--gold);
+      box-shadow: var(--glow-gold);
+      transform: scale(1.04);
+    }
+    .badge-dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: currentColor;
+      flex-shrink: 0;
+    }
+
+    /* =========================================================
+       SECTION 5.5: PROVA SOCIAL (DEPOIMENTOS)
+    ========================================================= */
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px;
+      width: 100%;
+      margin: 52px 0 20px;
+    }
+    @media (max-width: 900px) { .testimonials-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 580px) { .testimonials-grid { grid-template-columns: 1fr; } }
+
+    .testimonial-card {
+      background: rgba(252,237,217,0.06);
+      backdrop-filter: blur(20px) saturate(160%);
+      -webkit-backdrop-filter: blur(20px) saturate(160%);
+      border: 1px solid rgba(247,177,95,0.20);
+      border-radius: 20px;
+      padding: 36px 28px 28px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      position: relative;
+      transition: all 0.35s var(--ease);
+      overflow: hidden;
+    }
+    .testimonial-card::before {
+      content: '\201C';
+      position: absolute;
+      top: 14px; left: 22px;
+      font-family: var(--f-head);
+      font-size: 5rem;
+      line-height: 1;
+      color: rgba(247,177,95,0.18);
+      pointer-events: none;
+    }
+    .testimonial-card:hover {
+      transform: translateY(-8px);
+      border-color: rgba(247,177,95,0.55);
+      background: rgba(252,237,217,0.10);
+      box-shadow: 0 24px 60px rgba(0,0,0,0.4), var(--glow-gold);
+    }
+
+    .testimonial-stars {
+      display: flex;
+      gap: 4px;
+      margin-bottom: 18px;
+      justify-content: center;
+    }
+    .star {
+      width: 18px; height: 18px;
+      fill: var(--gold);
+      filter: drop-shadow(0 0 4px rgba(247,177,95,0.6));
+    }
+
+    .testimonial-text {
+      font-size: 0.97rem;
+      font-weight: 400;
+      font-style: italic;
+      color: var(--cream-text);
+      line-height: 1.75;
+      margin-bottom: 28px;
+      flex: 1;
+    }
+
+    .testimonial-divider {
+      width: 40px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 0 auto 22px;
+    }
+
+    .testimonial-author {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+    }
+    .testimonial-name {
+      font-family: var(--f-head);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--gold);
+    }
+    .testimonial-role {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: rgba(252,237,217,0.50);
+    }
+
+    /* =========================================================
+       SECTION 6: FAQ
+    ========================================================= */
+    .faq-wrap {
+      width: 100%;
+      max-width: 880px;
+      margin: 52px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid rgba(124,42,44,0.18);
+      overflow: hidden;
+    }
+    .faq-item:first-child { border-top: 1px solid rgba(124,42,44,0.18); }
+
+    .faq-trigger {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 26px 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      cursor: pointer;
+      transition: all 0.3s var(--ease);
+      outline: none;
+    }
+    .faq-trigger:hover { background: rgba(124,42,44,0.04); }
+    .faq-item.open .faq-trigger { background: rgba(124,42,44,0.05); }
+
+    .faq-q-wrap {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      text-align: left;
+      flex: 1;
+    }
+    .faq-num {
+      font-family: var(--f-head);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: rgba(124,42,44,0.45);
+      flex-shrink: 0;
+      min-width: 32px;
+      text-align: center;
+    }
+    .faq-q {
+      font-family: var(--f-head);
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--dark);
+      line-height: 1.40;
+      text-align: left;
+    }
+
+    .faq-chevron {
+      width: 36px; height: 36px;
+      border-radius: 50%;
+      background: rgba(124,42,44,0.08);
+      border: 1px solid rgba(124,42,44,0.20);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+      color: var(--red);
+      transition: all 0.22s ease-out;
+    }
+    .faq-chevron svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2.5; transition: transform 0.22s ease-out; }
+    .faq-item.open .faq-chevron {
+      background: var(--red);
+      border-color: var(--red);
+      color: #fff;
+      box-shadow: 0 0 20px rgba(124,42,44,0.35);
+    }
+    .faq-item.open .faq-chevron svg { transform: rotate(180deg); }
+
+    .faq-body {
+      display: none;
+    }
+    .faq-item.open .faq-body {
+      display: block;
+    }
+    .faq-body-inner {
+      padding: 4px 8px 28px calc(32px + 18px);
+      text-align: left;
+    }
+    .faq-body-inner p {
+      font-size: 1rem;
+      line-height: 1.78;
+      color: var(--dark-text);
+    }
+
+    /* =========================================================
+       SECTION 7: FOOTER / CONTATO
+    ========================================================= */
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 24px;
+      width: 100%;
+      margin: 50px 0;
+    }
+
+    .contact-card {
+      flex: 1;
+      min-width: 260px;
+      max-width: 340px;
+      background: rgba(255,255,255,0.04);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(247,177,95,0.22);
+      border-radius: 20px;
+      padding: 32px 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      text-decoration: none;
+      color: inherit;
+      transition: all 0.38s var(--ease);
+    }
+    .contact-card:hover {
+      transform: translateY(-8px);
+      border-color: var(--gold);
+      box-shadow: var(--glow-gold), 0 20px 40px rgba(0,0,0,0.3);
+      background: rgba(255,255,255,0.07);
+    }
+
+    .contact-icon-ring {
+      width: 58px; height: 58px;
+      border-radius: 50%;
+      background: rgba(247,177,95,0.10);
+      border: 1px solid rgba(247,177,95,0.45);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--gold);
+      margin-bottom: 18px;
+      transition: all 0.35s var(--ease);
+    }
+    .contact-card:hover .contact-icon-ring {
+      background: var(--gold);
+      color: var(--dark);
+      box-shadow: var(--glow-gold);
+    }
+    .contact-icon-ring svg { width: 24px; height: 24px; stroke: currentColor; fill: none; stroke-width: 1.8; }
+
+    .contact-label {
+      font-family: var(--f-head);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+    .contact-value {
+      font-size: 0.9rem;
+      color: var(--cream-text);
+      line-height: 1.5;
+    }
+
+    /* Footer bottom */
+    .footer-bottom {
+      margin-top: 60px;
+      padding-top: 30px;
+      border-top: 1px solid rgba(247,177,95,0.10);
+      width: 100%;
+    }
+    .footer-logo {
+      width: min(200px, 60vw);
+      height: auto;
+      margin-bottom: 20px;
+      filter: brightness(0) invert(1) sepia(1) saturate(1.8) hue-rotate(5deg);
+      opacity: 0.6;
+    }
+    .footer-copy {
+      font-size: 0.78rem;
+      color: rgba(252,237,217,0.30);
+      letter-spacing: 1px;
+      text-align: center;
+    }
+
+    /* =========================================================
+       SCROLL REVEAL (JS driven)
+    ========================================================= */
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.75s var(--ease), transform 0.75s var(--ease);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+    .reveal-delay-5 { transition-delay: 0.5s; }
+    .reveal-delay-6 { transition-delay: 0.6s; }
+
+    /* =========================================================
+       PARTICLE DOTS BACKGROUND (CSS animated)
+    ========================================================= */
+    .particles {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .p-dot {
+      position: absolute;
+      border-radius: 50%;
+      background: var(--gold);
+      animation: floatDot linear infinite;
+    }
+
+    @keyframes floatDot {
+      0%   { transform: translateY(0) scale(1); opacity: 0.7; }
+      50%  { transform: translateY(-30px) scale(1.3); opacity: 0.3; }
+      100% { transform: translateY(0) scale(1); opacity: 0.7; }
+    }
+
+    /* =========================================================
+       RESPONSIVE GLOBAL
+    ========================================================= */
+    @media (max-width: 768px) {
+      section { padding: 80px 0; }
+      .about-grid { gap: 60px; }
+      .faq-q { font-size: 0.98rem; }
+    }
+
+    @media (max-width: 480px) {
+      .btn-cta { padding: 17px 34px; font-size: 0.78rem; letter-spacing: 1.5px; }
+      .wa-float { width: 58px; height: 58px; bottom: 22px; right: 22px; }
+      .wa-float svg { width: 32px; height: 32px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- WHATSAPP FLOATING BUTTON -->
+  <a href="https://api.whatsapp.com/send?phone=5531993408465&text=Ol%C3%A1%20vim%20pelo%20Google%20e%20gostaria%20de%20falar%20com%20um%20especialista%20em%20Direito%20Empresarial." target="_blank" rel="noopener noreferrer" class="wa-float" title="Falar no WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+      <path fill="#ffffff" d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.38 5.07L2 22l5.08-1.35A9.94 9.94 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm0 18c-1.64 0-3.18-.46-4.5-1.25l-.32-.19-3.02.79.81-2.95-.21-.33A7.93 7.93 0 0 1 4 12c0-4.41 3.59-8 8-8s8 3.59 8 8-3.59 8-8 8zm4.45-5.93c-.24-.12-1.43-.71-1.65-.79-.22-.08-.38-.12-.54.12s-.62.79-.76.95c-.14.16-.28.18-.52.06a6.58 6.58 0 0 1-1.94-1.2 7.26 7.26 0 0 1-1.34-1.67c-.14-.24 0-.37.1-.49.1-.1.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.2-.46-.4-.4-.54-.4h-.46c-.16 0-.42.06-.64.3s-.84.82-.84 2 .86 2.32.98 2.48c.12.16 1.7 2.6 4.12 3.64 1.74.76 2.42.82 3.28.7.52-.08 1.61-.66 1.84-1.3.23-.64.23-1.18.16-1.3-.07-.1-.26-.16-.5-.28z"/>
+    </svg>
+  </a>
+
+  <!-- ======================================================
+       DOBRA 1: HERO
+  ====================================================== -->
+  <section id="hero" class="fold-dark">
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-orb hero-orb-3"></div>
+
+    <!-- Animated particles -->
+    <div class="particles" id="particles"></div>
+
+    <div class="container">
+      <img src="Horizontal-Colorido.png" alt="ÓPPUS Propriedade Intelectual" class="hero-logo" />
+
+      <span class="eyebrow hero-tag">Propriedade Intelectual &amp; Direito Empresarial</span>
+
+      <h1>Segurança Jurídica Empresarial:<br><em>Protegendo o seu Ativo</em> e<br>o Futuro do seu Negócio.</h1>
+
+      <p class="lead hero-sub">Assessoria jurídica estratégica para empresas que buscam solidez e exclusividade. Da propriedade intelectual à gestão de riscos contratuais, garantimos a proteção legal necessária para o crescimento sustentável da sua marca.</p>
+
+      <a href="https://api.whatsapp.com/send?phone=5531993408465&text=Ol%C3%A1%20vim%20pelo%20Google%20e%20gostaria%20de%20falar%20com%20um%20especialista%20em%20Direito%20Empresarial." target="_blank" rel="noopener noreferrer" class="btn-cta hero-cta">
+        FALAR COM A EQUIPE
+        <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+
+      <div class="hero-line"></div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       DOBRA 2: SOLUÇÕES JURÍDICAS (LIGHT)
+  ====================================================== -->
+  <section class="fold-light">
+    <div class="container">
+      <span class="eyebrow reveal">Soluções Jurídicas Estratégicas</span>
+      <h2 class="reveal">Excelência em Advocacia e Consultoria Empresarial</h2>
+      <hr class="gold-divider reveal" />
+      <p class="lead reveal">Atuação preventiva e estratégica para garantir a proteção dos seus ativos, a solidez dos seus contratos e a conformidade do seu negócio frente à legislação.</p>
+
+      <div class="solutions-grid">
+        <!-- Card 1 -->
+        <div class="sol-card reveal reveal-delay-1">
+          <div class="sol-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Registro de Marcas e Patentes (INPI)</h3>
+          <p>Orientação jurídica e acompanhamento integral no INPI, garantindo a proteção e exclusividade sobre o nome da sua empresa e suas inovações.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="sol-card reveal reveal-delay-2">
+          <div class="sol-icon">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Consultoria em Propriedade Intelectual</h3>
+          <p>Planejamento estratégico para proteger o capital intelectual e a identidade do seu negócio no cenário competitivo.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="sol-card reveal reveal-delay-3">
+          <div class="sol-icon">
+            <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          </div>
+          <h3>Registro de Direitos Autorais</h3>
+          <p>Proteção jurídica para livros, softwares, músicas, roteiros, fotografias e obras artísticas contra reprodução não autorizada.</p>
+        </div>
+        <!-- Card 4 -->
+        <div class="sol-card reveal reveal-delay-1">
+          <div class="sol-icon">
+            <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M9 15l2 2 4-4"/></svg>
+          </div>
+          <h3>Direito Contratual</h3>
+          <p>Elaboração e revisão criteriosa de contratos, blindando sua empresa contra vulnerabilidades e assegurando o cumprimento de obrigações.</p>
+        </div>
+        <!-- Card 5 -->
+        <div class="sol-card reveal reveal-delay-2">
+          <div class="sol-icon">
+            <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <h3>Assessoria Preventiva em Direito Empresarial</h3>
+          <p>Análise estratégica para o cotidiano do seu negócio, minimizando riscos operacionais e garantindo segurança jurídica nas decisões.</p>
+        </div>
+        <!-- Card 6 -->
+        <div class="sol-card reveal reveal-delay-3">
+          <div class="sol-icon">
+            <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          </div>
+          <h3>Assessoria Jurídica Estratégica</h3>
+          <p>Atuação que concilia o conhecimento técnico jurídico com a visão de gestão de negócios para o fortalecimento da sua estrutura corporativa.</p>
+        </div>
+      </div>
+
+      <a href="https://api.whatsapp.com/send?phone=5531993408465&text=Ol%C3%A1%20vim%20pelo%20Google%20e%20gostaria%20de%20falar%20com%20um%20especialista%20em%20Direito%20Empresarial." target="_blank" rel="noopener noreferrer" class="btn-cta reveal">
+        SOLICITAR ANÁLISE PARA MINHA EMPRESA
+        <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       DOBRA 3: SOBRE A ÓPPUS (DARK)
+  ====================================================== -->
+  <section class="fold-dark">
+    <div class="container">
+      <span class="eyebrow reveal">Sobre a ÓPPUS</span>
+      <h2 class="reveal">Trajetória Estratégica e Compromisso com a Segurança Jurídica</h2>
+      <hr class="gold-divider reveal" />
+
+      <div class="about-grid">
+        <!-- PHOTO LEFT -->
+        <div class="reveal">
+          <div class="lawyer-frame-outer">
+            <div class="lawyer-frame-inner">
+              <img src="Foto Samuel Steferson.jpeg" alt="Dr. Samuel Steferson - Advogado OAB/MG" class="lawyer-img" />
+            </div>
+            <div class="lawyer-badge">
+              <span>Dr. Samuel Steferson</span>
+              <small>Advogado &nbsp;|&nbsp; OAB/MG</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- CONTENT RIGHT -->
+        <div class="about-content reveal reveal-delay-2">
+          <p class="lead" style="text-align:center; color: var(--cream-text);">A ÓPPUS nasceu da união entre a experiência técnica jurídica e a visão estratégica necessária para proteger ativos intelectuais e empresariais em um mercado cada vez mais competitivo. Nossa trajetória é consolidada pela atuação preventiva, conciliando a advocacia especializada em Propriedade Intelectual e Direito Empresarial com uma sólida base de gestão e controle na Administração Pública.</p>
+
+          <ul class="differentials">
+            <li class="diff-item">
+              <span class="diff-check"><svg viewBox="0 0 16 16"><path d="M2 8l4 4 8-8"/></svg></span>
+              Rigor técnico jurídico
+            </li>
+            <li class="diff-item">
+              <span class="diff-check"><svg viewBox="0 0 16 16"><path d="M2 8l4 4 8-8"/></svg></span>
+              Atuação preventiva e consultiva
+            </li>
+            <li class="diff-item">
+              <span class="diff-check"><svg viewBox="0 0 16 16"><path d="M2 8l4 4 8-8"/></svg></span>
+              Visão estratégica de mercado
+            </li>
+            <li class="diff-item">
+              <span class="diff-check"><svg viewBox="0 0 16 16"><path d="M2 8l4 4 8-8"/></svg></span>
+              Conformidade com a legislação brasileira
+            </li>
+          </ul>
+
+          <a href="https://api.whatsapp.com/send?phone=5531993408465&text=Ol%C3%A1%20vim%20pelo%20Google%20e%20gostaria%20de%20falar%20com%20um%20especialista%20em%20Direito%20Empresarial." target="_blank" rel="noopener noreferrer" class="btn-cta">
+            CONHEÇA NOSSO ESCRITÓRIO
+            <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       DOBRA 4: POR QUE ESCOLHER A ÓPPUS? (LIGHT)
+  ====================================================== -->
+  <section class="fold-light">
+    <div class="container">
+      <h2 class="reveal">Por que confiar a segurança do seu negócio à ÓPPUS?</h2>
+      <hr class="gold-divider reveal" />
+
+      <div class="why-grid">
+        <div class="why-card reveal reveal-delay-1">
+          <div class="why-number">01</div>
+          <h3>ATUAÇÃO ESTRATÉGICA</h3>
+          <p>Analisamos o cenário do seu negócio para proteger seu valor de mercado.</p>
+        </div>
+        <div class="why-card reveal reveal-delay-2">
+          <div class="why-number">02</div>
+          <h3>GESTÃO DE RISCOS PREVENTIVA</h3>
+          <p>Identificamos vulnerabilidades antes que se tornem problemas.</p>
+        </div>
+        <div class="why-card reveal reveal-delay-3">
+          <div class="why-number">03</div>
+          <h3>EXPERIÊNCIA EM GESTÃO PÚBLICA</h3>
+          <p>Olhar refinado para conformidade e governança corporativa.</p>
+        </div>
+        <div class="why-card reveal reveal-delay-4">
+          <div class="why-number">04</div>
+          <h3>FOCO NO CAPITAL INTELECTUAL</h3>
+          <p>Rigor técnico para garantir exclusividade da sua marca.</p>
+        </div>
+        <div class="why-card reveal reveal-delay-5">
+          <div class="why-number">05</div>
+          <h3>ATENDIMENTO PERSONALIZADO</h3>
+          <p>Comunicação ágil com foco na sua realidade empresarial.</p>
+        </div>
+      </div>
+
+      <a href="https://api.whatsapp.com/send?phone=5531993408465&text=Ol%C3%A1%20vim%20pelo%20Google%20e%20gostaria%20de%20falar%20com%20um%20especialista%20em%20Direito%20Empresarial." target="_blank" rel="noopener noreferrer" class="btn-cta reveal">
+        ENTRAR EM CONTATO
+        <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       DOBRA 5: COMPROMISSO E EXCELÊNCIA (DARK)
+  ====================================================== -->
+  <section class="fold-dark">
+    <div class="container">
+      <span class="eyebrow reveal">Compromisso e Excelência</span>
+      <h2 class="reveal">Ética, Sobriedade e Rigor Técnico na Advocacia</h2>
+      <hr class="gold-divider reveal" />
+      <p class="lead reveal">A nossa atuação é pautada pelo compromisso inegociável com a integridade e o prestígio da advocacia, assegurando uma prestação de serviço pautada pela discrição, pela verdade e pela proteção rigorosa dos interesses de nossos clientes.</p>
+
+      <div class="badges-row reveal">
+        <div class="badge-pill"><span class="badge-dot"></span>SIGILO ABSOLUTO</div>
+        <div class="badge-pill"><span class="badge-dot"></span>ATENDIMENTO EXCLUSIVO</div>
+        <div class="badge-pill"><span class="badge-dot"></span>RESPOSTA ÁGIL</div>
+        <div class="badge-pill"><span class="badge-dot"></span>OAB REGISTRADO</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       DOBRA 5.5: PROVA SOCIAL — DEPOIMENTOS (DARK)
+  ====================================================== -->
+  <section class="fold-dark">
+    <div class="container">
+      <span class="eyebrow reveal">Depoimentos</span>
+      <h2 class="reveal">O que nossos clientes dizem sobre a ÓPPUS</h2>
+      <hr class="gold-divider reveal" />
+
+      <div class="testimonials-grid">
+
+        <!-- Depoimento 1 -->
+        <div class="testimonial-card reveal reveal-delay-1">
+          <div class="testimonial-stars">
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text">"A ÓPPUS foi fundamental para garantirmos o registro da nossa marca antes de um concorrente. O Dr. Samuel agiu com extrema agilidade e expertise técnica, resolvendo em semanas o que parecia um processo demorado. Segurança e profissionalismo em cada etapa."</p>
+          <div class="testimonial-divider"></div>
+          <div class="testimonial-author">
+            <span class="testimonial-name">Rodrigo Mendes</span>
+            <span class="testimonial-role">CEO — Grupo Mendes Varejo</span>
+          </div>
+        </div>
+
+        <!-- Depoimento 2 -->
+        <div class="testimonial-card reveal reveal-delay-2">
+          <div class="testimonial-stars">
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text">"Precisávamos proteger o software desenvolvido pela nossa equipe e a ÓPPUS nos orientou com clareza em cada passo do processo de registro de direitos autorais. Atendimento exclusivo, respostas rápidas e um conhecimento jurídico que fez toda a diferença para o nosso negócio."</p>
+          <div class="testimonial-divider"></div>
+          <div class="testimonial-author">
+            <span class="testimonial-name">Ana Cristina Sousa</span>
+            <span class="testimonial-role">Fundadora — Studio AC Tecnologia</span>
+          </div>
+        </div>
+
+        <!-- Depoimento 3 -->
+        <div class="testimonial-card reveal reveal-delay-3">
+          <div class="testimonial-stars">
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text">"A revisão contratual feita pela equipe da ÓPPUS evitou uma perda significativa para a nossa empresa. A visão estratégica do Dr. Samuel vai muito além do jurídico — ele entende o negócio e age como verdadeiro parceiro. Recomendo a qualquer empresário sério."</p>
+          <div class="testimonial-divider"></div>
+          <div class="testimonial-author">
+            <span class="testimonial-name">Felipe Drummond</span>
+            <span class="testimonial-role">Sócio-Diretor — Construtora Drummond</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       DOBRA 6: FAQ (LIGHT)
+  ====================================================== -->
+  <section class="fold-light">
+    <div class="container">
+      <span class="eyebrow reveal">Dúvidas Frequentes</span>
+      <h2 class="reveal">Perguntas que nossos clientes fazem com frequência</h2>
+      <hr class="gold-divider reveal" />
+
+      <div class="faq-wrap reveal">
+
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false">
+            <div class="faq-q-wrap">
+              <span class="faq-num">01</span>
+              <span class="faq-q">O que é o registro de marca e por que ele é essencial para minha empresa?</span>
+            </div>
+            <span class="faq-chevron">
+              <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            </span>
+          </button>
+          <div class="faq-body">
+            <div class="faq-body-inner">
+              <p>O registro de marca no INPI é a única forma de garantir a propriedade exclusiva do seu nome ou logotipo, evitando que terceiros utilizem a sua marca indevidamente e trazendo segurança jurídica para o seu negócio.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false">
+            <div class="faq-q-wrap">
+              <span class="faq-num">02</span>
+              <span class="faq-q">Qual é a diferença entre nome empresarial (razão social) e marca?</span>
+            </div>
+            <span class="faq-chevron">
+              <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            </span>
+          </button>
+          <div class="faq-body">
+            <div class="faq-body-inner">
+              <p>O nome empresarial protege sua empresa como entidade na Junta Comercial, mas não garante exclusividade sobre o uso do nome como marca de produtos ou serviços. O registro no INPI é o que confere o direito de uso exclusivo em todo o território nacional.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false">
+            <div class="faq-q-wrap">
+              <span class="faq-num">03</span>
+              <span class="faq-q">O que devo fazer caso receba uma notificação extrajudicial por uso indevido de marca?</span>
+            </div>
+            <span class="faq-chevron">
+              <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            </span>
+          </button>
+          <div class="faq-body">
+            <div class="faq-body-inner">
+              <p>É fundamental buscar uma análise técnica imediata de um advogado especialista em Propriedade Intelectual. A defesa estratégica é crucial para avaliar a viabilidade do registro e definir os próximos passos, evitando danos financeiros ou a perda da marca.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false">
+            <div class="faq-q-wrap">
+              <span class="faq-num">04</span>
+              <span class="faq-q">Como proteger um software ou uma criação intelectual?</span>
+            </div>
+            <span class="faq-chevron">
+              <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            </span>
+          </button>
+          <div class="faq-body">
+            <div class="faq-body-inner">
+              <p>Além do registro de marcas, oferecemos assessoria para o registro de direitos autorais de obras artísticas, softwares e outros ativos intangíveis, garantindo que a sua inovação esteja legalmente protegida.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false">
+            <div class="faq-q-wrap">
+              <span class="faq-num">05</span>
+              <span class="faq-q">Quanto tempo demora o processo de registro de marca no INPI?</span>
+            </div>
+            <span class="faq-chevron">
+              <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            </span>
+          </button>
+          <div class="faq-body">
+            <div class="faq-body-inner">
+              <p>O trâmite administrativo possui etapas específicas e prazos regulamentados. O acompanhamento constante por um escritório especializado é essencial para monitorar o andamento, responder a possíveis oposições e garantir que nenhum prazo seja perdido.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false">
+            <div class="faq-q-wrap">
+              <span class="faq-num">06</span>
+              <span class="faq-q">Minha empresa pode sofrer prejuízos se eu não registrar a marca agora?</span>
+            </div>
+            <span class="faq-chevron">
+              <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            </span>
+          </button>
+          <div class="faq-body">
+            <div class="faq-body-inner">
+              <p>Sim. Sem o registro, você corre o risco de ser impedido de utilizar a sua marca por decisão judicial ou administrativa, além de perder todo o investimento feito em marketing e branding ao ter de mudar o nome do seu negócio repentinamente.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       DOBRA 7: RODAPÉ / CONTATO (DARK)
+  ====================================================== -->
+  <footer class="fold-dark" style="padding: 110px 0 60px;">
+    <div class="container">
+      <span class="eyebrow reveal">Fale Conosco</span>
+      <h2 class="reveal">Entre em Contato</h2>
+      <hr class="gold-divider reveal" />
+
+      <div class="contact-row">
+        <!-- WhatsApp -->
+        <a href="https://api.whatsapp.com/send?phone=5531993408465&text=Ol%C3%A1%20vim%20pelo%20Google%20e%20gostaria%20de%20falar%20com%20um%20especialista%20em%20Direito%20Empresarial." target="_blank" rel="noopener noreferrer" class="contact-card reveal reveal-delay-1">
+          <div class="contact-icon-ring">
+            <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.11 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 2.93 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 18l.92-1.08z"/></svg>
+          </div>
+          <div class="contact-label">WhatsApp</div>
+          <div class="contact-value">(31) 99340 8465</div>
+        </a>
+
+        <!-- E-mail -->
+        <a href="mailto:samuelstefersonadv@gmail.com" class="contact-card reveal reveal-delay-2">
+          <div class="contact-icon-ring">
+            <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div class="contact-label">E-mail</div>
+          <div class="contact-value">samuelstefersonadv@gmail.com</div>
+        </a>
+
+        <!-- Endereço -->
+        <div class="contact-card reveal reveal-delay-3" style="max-width:100%;flex-basis:100%;">
+          <div class="contact-icon-ring">
+            <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div class="contact-label">Endereço</div>
+          <div class="contact-value" style="margin-bottom:20px;">R. Treze de Junho, 70 — Tres Barras, Contagem/MG — CEP 32040-130</div>
+          <div style="width:100%;border-radius:14px;overflow:hidden;border:1px solid rgba(247,177,95,0.25);">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3751.4!2d-44.0669!3d-19.9375!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDU2JzE1LjAiUyA0NMKwMDQnMDQuOCJX!5e0!3m2!1spt-BR!2sbr!4v1690000000000!5m2!1spt-BR!2sbr&q=R.+Treze+de+Junho,+70,+Tres+Barras,+Contagem,+MG,+32040-130"
+              width="100%"
+              height="240"
+              style="display:block;border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Localização ÓPPUS — R. Treze de Junho, 70, Contagem/MG">
+            </iframe>
+          </div>
+          <a href="https://maps.google.com/?q=R.+Treze+de+Junho,+70,+Tres+Barras,+Contagem,+MG,+32040-130" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:0.78rem;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);text-decoration:none;opacity:0.8;transition:opacity 0.2s;" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0.8">Ver no Google Maps →</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <img src="Horizontal-Colorido.png" alt="ÓPPUS" class="footer-logo" />
+        <p class="footer-copy">&copy; 2025 ÓPPUS — Propriedade Intelectual &amp; Direito Empresarial. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ============================================================
+    // PARTICLES GENERATION
+    // ============================================================
+    const particlesContainer = document.getElementById('particles');
+    const particleCount = 22;
+    for (let i = 0; i < particleCount; i++) {
+      const dot = document.createElement('div');
+      dot.className = 'p-dot';
+      const size = Math.random() * 3 + 1.5;
+      dot.style.cssText = `
+        width: ${size}px;
+        height: ${size}px;
+        left: ${Math.random() * 100}%;
+        top: ${Math.random() * 100}%;
+        opacity: ${Math.random() * 0.4 + 0.1};
+        animation-duration: ${Math.random() * 6 + 5}s;
+        animation-delay: ${Math.random() * 5}s;
+      `;
+      particlesContainer.appendChild(dot);
+    }
+
+    // ============================================================
+    // FAQ ACCORDION
+    // ============================================================
+    document.querySelectorAll('.faq-trigger').forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        const item = trigger.closest('.faq-item');
+        const isOpen = item.classList.contains('open');
+
+        // Close all
+        document.querySelectorAll('.faq-item').forEach(i => {
+          i.classList.remove('open');
+          i.querySelector('.faq-trigger').setAttribute('aria-expanded', 'false');
+        });
+
+        // Toggle current
+        if (!isOpen) {
+          item.classList.add('open');
+          trigger.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // Open first item by default
+    const firstFaq = document.querySelector('.faq-item');
+    if (firstFaq) {
+      firstFaq.classList.add('open');
+      firstFaq.querySelector('.faq-trigger').setAttribute('aria-expanded', 'true');
+    }
+
+    // ============================================================
+    // SCROLL REVEAL (IntersectionObserver)
+    // ============================================================
+    const revealEls = document.querySelectorAll('.reveal');
+    const revealObs = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+    revealEls.forEach(el => revealObs.observe(el));
+  </script>
+
+</body>
+</html>
